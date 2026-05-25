@@ -1,0 +1,8 @@
+- hosts: worker
+  become: yes
+  roles:
+    - nginx
+- hosts: deploy
+  become: yes
+  roles:
+    - haproxy

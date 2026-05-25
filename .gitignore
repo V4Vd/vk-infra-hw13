@@ -1,0 +1,24 @@
+# SSH keys and secrets
+*.pem
+*.key
+*.crt
+*.env
+secrets.yml
+
+# Ansible
+.ansible_facts
+ansible/ansible.cfg
+
+# Ansible logs
+*.retry
+*.log
+
+# System files
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
